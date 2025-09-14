@@ -1,0 +1,10 @@
+# Python dependencies
+
+fastapi
+uvicorn[standard]
+gspread
+google-auth
+python-dotenv
+geopy
+pydantic
+python-multipart
